@@ -46,7 +46,7 @@ Privacy-sanitized PDFs tailored across my three core engineering tracks live dir
 | **AI Support Ticket Triage & Safe Reply Pipeline** | Replayable 11-stage Gemini + Pydantic v2 state machine, dynamic JSON schema loading, 2-tier self-healing parser, `0.65` human-review confidence gate, and SHA-256 JSONL audit logs | [`Nikunj-Gupta-1/ticket-triage-pipeline`](https://github.com/Nikunj-Gupta-1/ticket-triage-pipeline) |
 | **AQI-Forecast: Urban Air Quality LSTM + HERE Traffic API** | 2-layer PyTorch LSTM (`24h` sequence window) fusing pollution time-series with live HERE Traffic `jamFactor` telemetry in a Streamlit simulator | [`Nikunj-Gupta-1/aqi-forecast-lstm`](https://github.com/Nikunj-Gupta-1/aqi-forecast-lstm) |
 | **Evidence-Removal Sensitivity Tester (AI Security Benchmark)** | Propositional vulnerability benchmark (`I ∧ V ∧ R`) testing 720 local LLM triage trials under 6 OSV perturbations + deterministic `MinimumEvidenceGate` + `10k` bootstrap CIs | 🔒 *Private Coursework Repo* |
-| **LLM Coursework: RPG Codex, Campus RAG & THA 3 Multi-Agent Eval** | `384-d` `all-MiniLM-L6-v2` pure linear-algebra semantic retrieval engine (`135` items, `<1ms` ranking), Campus Services RAG assistant, and THA 3 9-page Typst technical report + 5/5 live Ollama agentic evaluation suite (`local-agent`) | 🔒 *Private Coursework Repo* |
+| **LLM Coursework: RPG Codex, Campus RAG & THA 3 Multi-Agent Eval** | `384-d` `all-MiniLM-L6-v2` pure linear-algebra semantic retrieval engine (`135` items, `<1ms` ranking), Campus Services RAG assistant, and THA 3 6-page Typst technical report + 5/5 live Ollama agentic evaluation suite (`local-agent`) | 🔒 *Private Coursework Repo* |
 
 ### 02 // Cybersecurity, VAPT & Threat Intelligence
 
